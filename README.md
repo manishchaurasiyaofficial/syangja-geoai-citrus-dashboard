@@ -1,6 +1,6 @@
 # Syangja GeoAI Study: Spatial Dashboard for Citrus Orchard Assessment (`SYG-RAN-001`)
 
-[![Live Dashboard](https://shields.io)](https://github.io)
+**Live Interactive Dashboard:** [View Dashboard](https://github.io)
 
 **Undergraduate Final Year Project (FYP) - Stage 1 Prototype (Site 1 of 5)**  
 **Study Location:** Rangkhola, Putalibazar, Syangja District, Gandaki Province, Nepal  
@@ -46,6 +46,7 @@ This site represents **1 of 5 benchmark orchards** selected in **Stage 1** of an
 
 ## Usage
 * **Web Deployment:** Access the [Interactive Spatial Dashboard](https://github.io) directly in a web browser.
+
 * **Local Execution:** Download `SYG-RAN-001-dashboard.html` from this repository and open it in any standard web browser; no local server configuration is required.
 
 > **Scope & Limitations:** *This repository documents a Stage 1 prototype covering 1 of 5 planned study orchards. Yield potential figures reflect farmer estimates, and pest or pathogen notes (including suspected citrus greening) represent visual canopy observations rather than laboratory diagnoses. Suitability scores are provisional pending laboratory soil pH and nutrient analysis.*
